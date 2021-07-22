@@ -1,4 +1,4 @@
-#MVP LIST
+# MVP LIST
 
  Sunny, a Etsy clone, is a website where users can sign in and out to purchase 
 items. User can search list of items by category, name, rating and etc... 
