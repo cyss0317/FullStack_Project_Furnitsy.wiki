@@ -12,9 +12,21 @@
 
 
 ### Products
+id
+name
+category
+color
+price
+on sale
 
 ### Reviews
+id
+stars
+comment
+date
+helpful ?
 
 ### Cart
+
 
 ### 
