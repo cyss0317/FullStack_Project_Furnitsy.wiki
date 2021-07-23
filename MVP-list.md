@@ -4,8 +4,8 @@
 items. User can search list of items by category, name, rating and etc... 
 
 ### 1.Account creation, login, user authentication ( 1 day )
-     + Users can sign up, sign in, sign out
-     + Users require to login to use some features(ex. buying, sign out, change password
+    + Users can sign up, sign in, sign out
+    + Users require to login to use some features(ex. buying, sign out, change password
 
 ### 2.Nav elements for categories for item ( 2days )
     + Hover effect to dropdown for detailed category
