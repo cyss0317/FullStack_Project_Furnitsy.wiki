@@ -9,24 +9,43 @@
 | session_token   | string    | not null, indexed, unique |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
+cart id
 
 
 ### Products
 id
 name
+description
+stock
+weight
+measurement
 category
 color
 price
 on sale
+supplier id
+
+
+### Supplier
+id
+name
+type of furniture
+phone
+delivery date
+timestamp
 
 ### Reviews
-id
+review id
+user id
 stars
 comment
 date
 helpful ?
 
 ### Cart
+cart id
+user id
+product id
 
 
 ### 
