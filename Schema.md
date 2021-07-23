@@ -9,7 +9,8 @@
 | session_token   | string    | not null, indexed, unique |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
-cart id
+| cart id         | string    | not null, foreign key     |
+| address         | string    | not null                  |
 
 
 ### Products
@@ -29,7 +30,8 @@ supplier id
 ### Supplier
 id
 name
-type of furniture
+address
+product id
 phone
 delivery date
 timestamp
@@ -46,6 +48,10 @@ helpful ?
 cart id
 user id
 product id
+total price
 
 
-### 
+### order
+order id
+order status
+customer id
