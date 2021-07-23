@@ -14,41 +14,48 @@
 
 
 ### Products
-id
-name
-description
-stock
-weight
-measurement
-category
-color
-price
-on sale
-supplier id
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| name        | string    | not null, indexed     |
+| description | string    | not null              |
+| stock       | integer   | not null              |
+| measurement | string    | not null              |
+| color       | string    | not null, indexed     |
+| price       | float     | not null              |
+| supplier id | integer   | not null, indexed     |
 
 
 ### Supplier
-id
-name
-address
-product id
-phone
-delivery date
-timestamp
+
+| column name   | data type | details               |
+|---------------|-----------|-----------------------|
+| id            | integer   | not null, primary key |
+| name          | string    | not null, indexed     |
+| address       | string    | not null              |
+| product id    | integer   | not null              |
+| phone         | integer   | not null              |
+| delivery date | string    | not null, indexed     |
 
 ### Reviews
-review id
-user id
-stars
-comment
-date
-helpful ?
+| column name   | data type | details               |
+|---------------|-----------|-----------------------|
+| id            | integer   | not null, primary key |
+| user id       | integer   | not null, indexed     |
+| stars         | integer   | not null              |
+| comment       | string    | not null              |
+| helpful       | boolean   |                       |
+| delivery date | string    | not null, indexed     |
+| price         | float     | not null              |
+| supplier id   | integer   | not null, indexed     |
 
 ### Cart
-cart id
-user id
-product id
-total price
+| column name   | data type | details               |
+|---------------|-----------|-----------------------|
+| id            | integer   | not null, primary key |
+| user id       | integer   | not null, indexed     |
+| product id    | integer   | not null              |
+| total price   | float     |                       |
 
 
 ### order
