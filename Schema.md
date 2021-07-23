@@ -59,6 +59,8 @@
 
 
 ### order
-order id
-order status
-customer id
+| column name   | data type | details               |
+|---------------|-----------|-----------------------|
+| id            | integer   | not null, primary key |
+| user id       | integer   | not null, indexed     |
+| order status  | string    | not null              |
