@@ -6,12 +6,10 @@ Sample State
             1: {
                 id: 1,
                 email: "sunny@gmail.com",
-                authorId: "sunny"
             }
             1: {
                 id: 1,
                 email: "sunny@gmail.com",
-                authorId: "sunny"
             }
         },
         products: {
@@ -65,10 +63,11 @@ Sample State
                 userId: 1,
                 orderStatus: "order is being shipped"
             }
-        }
+        },
         reviews: {
             1: {
                 id: 1,
+                userId: 1,
                 stars: 4,
                 comment: "It's comfortable"
                 helpful: 5
