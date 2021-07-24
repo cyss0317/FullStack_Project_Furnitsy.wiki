@@ -33,7 +33,6 @@
 | id            | integer   | not null, primary key |
 | name          | string    | not null, indexed     |
 | address       | string    | not null              |
-| product ids      | integer   | not null              |
 | phone         | integer   | not null              |
 | delivery date | string    | not null, indexed     |
 
