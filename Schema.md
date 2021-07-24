@@ -44,9 +44,7 @@
 | stars         | integer   | not null              |
 | comment       | string    | not null              |
 | helpful       | integer   |                       |
-| delivery date | string    | not null, indexed     |
-| price         | float     | not null              |
-| supplier id   | integer   | not null, indexed     |
+
 
 ### Cart
 | column name   | data type | details               |
