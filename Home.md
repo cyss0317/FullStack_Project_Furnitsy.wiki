@@ -4,7 +4,7 @@ Welcome to the Sunny(Etsy) wiki!
 
 * [MVP List](https://github.com/cyss0317/FullStack_Project_Sunny/wiki/MVP-list)
 
-* [Schema](https://github.com/cyss0317/FullStack_Project_Sunny/wiki/Backend-Routes)
+* [Schema](https://github.com/cyss0317/FullStack_Project_Sunny/wiki/Schema)
 
 * [Frontend routes and components](https://github.com/cyss0317/FullStack_Project_Sunny/wiki/Frontend-routes-and-components)
 
