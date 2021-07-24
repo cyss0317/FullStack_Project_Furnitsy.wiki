@@ -80,6 +80,7 @@ Sample State
     errors: {
         login: ["Incorrect username/password combination"],
         reviewForm: ["comment cannot be blank"], ["minimum stars starts from 1"]
+        productError: ["cannot find item you are looking for..."]
     },
     session: {currentUserId: 1 }
 
