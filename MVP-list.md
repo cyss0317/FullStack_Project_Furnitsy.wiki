@@ -13,12 +13,14 @@ items. User can search list of items by category, name, rating and etc...
 
 ### 3.Search bar ( 2days )
     + User can search item by name
+    + by review stars
+    + by color
 
-### 3.Item listed by Category ( 2days )
+### 4.Item listed by Category ( 2days )
     + By price ASC or DEC (Bonus)
     + By rating ASC or DEC (Bonus)
 
-### 4.Add to cart ( 2 day)
+### 5.Add to cart ( 2 day)
     + Users can add item to cart/ remove item from cart
     + Users can see the total amount
     + Discounted amount
@@ -26,6 +28,8 @@ items. User can search list of items by category, name, rating and etc...
     + Gift Option (Bonus)
         +Gift messaging box (Bonus)
 
-### 5.Feature to load more items when scroll down to the end ( 1days )
+### 6.Comments and Reviews ( 2days )
+    + User can leave comment with stars
+    + User's comments can have helpful tag that they can click on
 
-### 6.Hosting on Horoku( 0.5days )
+### 7.Hosting on Horoku( 0.5days )
