@@ -28,7 +28,7 @@
 | price       | float     | not null              |
 | supplier_id | integer   | not null, indexed     |
 
-* supplier_id reference to supplier
+* supplier_id reference to supplier, foreign key
 * index on supplier_id
 * index on name, color, price, stock
 
@@ -51,7 +51,7 @@
 | stars         | integer   | not null              |
 | comment       | string    | not null              |
 | helpful       | integer   |                       |
-* user_id reference to users
+* user_id reference to users, foreign key
 * index on user_id
 
 
@@ -62,8 +62,8 @@
 | user_id       | integer   | not null, indexed     |
 | product_id    | integer   | not null              |
 | total price   | float     |                       |
-* user_id reference to users
-* product_id reference to product
+* user_id reference to users, foreign key
+* product_id reference to product, foreign key
 * index on user_id
 
 ### order
@@ -72,6 +72,6 @@
 | id            | integer   | not null, primary key |
 | user id       | integer   | not null, indexed     |
 | order status  | string    | not null              |
-* user_id reference to users
+* user_id reference to users, foreign key
 * index on user_id
 * index on order status
