@@ -12,6 +12,9 @@
 | cart id         | string    | not null, foreign key     |
 | address         | string    | not null                  |
 
+* index on email, unique: true
+* index on cart_id, unique: true
+* index on session_token, unique: true
 
 ### Products
 | column name | data type | details               |
@@ -23,8 +26,11 @@
 | measurement | string    | not null              |
 | color       | string    | not null, indexed     |
 | price       | float     | not null              |
-| supplier id | integer   | not null, indexed     |
+| supplier_id | integer   | not null, indexed     |
 
+* supplier_id reference to supplier
+* index on supplier_id
+* index on name, color, price, stock
 
 ### Supplier
 
@@ -35,6 +41,7 @@
 | address       | string    | not null              |
 | phone         | integer   | not null              |
 | delivery date | string    | not null, indexed     |
+* index on name
 
 ### Reviews
 | column name   | data type | details               |
@@ -44,16 +51,20 @@
 | stars         | integer   | not null              |
 | comment       | string    | not null              |
 | helpful       | integer   |                       |
+* user_id reference to users
+* index on user_id
 
 
 ### Cart
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
 | id            | integer   | not null, primary key |
-| user id       | integer   | not null, indexed     |
-| product id    | integer   | not null              |
+| user_id       | integer   | not null, indexed     |
+| product_id    | integer   | not null              |
 | total price   | float     |                       |
-
+* user_id reference to users
+* product_id reference to product
+* index on user_id
 
 ### order
 | column name   | data type | details               |
@@ -61,3 +72,6 @@
 | id            | integer   | not null, primary key |
 | user id       | integer   | not null, indexed     |
 | order status  | string    | not null              |
+* user_id reference to users
+* index on user_id
+* index on order status
