@@ -1,6 +1,6 @@
 ## Schema
 
-### Users
+### users
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
@@ -16,7 +16,7 @@
 * index on cart_id, unique: true
 * index on session_token, unique: true
 
-### Products
+### products
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
@@ -32,7 +32,7 @@
 * index on supplier_id
 * index on name, color, price, stock
 
-### Supplier
+### supplier
 
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
@@ -43,7 +43,7 @@
 | delivery date | string    | not null, indexed     |
 * index on name
 
-### Reviews
+### reviews
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
 | id            | integer   | not null, primary key |
@@ -55,7 +55,7 @@
 * index on user_id
 
 
-### Cart
+### cart
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
 | id            | integer   | not null, primary key |
