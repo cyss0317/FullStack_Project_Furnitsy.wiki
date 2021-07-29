@@ -42,19 +42,7 @@ Sample State
             1: {
                 id: 1,
                 userId: 1,
-                products: {
-                    1: {
-                        id: 2,
-                        name: "potato bench",
-                        price: 499.00
-                    },
-                    2: {
-                        id: 1,
-                        name: "potato couch",
-                        price: 499.00
-                    }
-                },
-                totalPrice: 998.00
+                products: [1, 2]
             }
         },
         order: {
