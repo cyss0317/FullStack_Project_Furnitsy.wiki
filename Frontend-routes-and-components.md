@@ -13,6 +13,12 @@ Frontend routes and components
   * ProfileComponent(login, logout, cart, search bar, order)
   * 
 
+* /reviews/new
+  * ReviewForm
+
+* 
+  *
+
 * 
   *
 
