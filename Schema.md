@@ -9,11 +9,9 @@
 | `session_token`   | string    | not null, indexed, unique |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
-| `cart_id`         | string    | not null, foreign key     |
 | `address`         | string    | not null                  |
 
 * index on email, unique: true
-* index on cart_id, unique: true
 * index on session_token, unique: true
 
 ### products
