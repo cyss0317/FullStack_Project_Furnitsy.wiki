@@ -20,7 +20,7 @@ Sample State
                 stock: 4,
                 color: "blue",
                 price: 499.00,
-                category: couch
+                category: "couch"
             },
               1: {
                 id: 2,
