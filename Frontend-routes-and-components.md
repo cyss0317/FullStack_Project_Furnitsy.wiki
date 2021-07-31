@@ -10,7 +10,7 @@ Frontend routes and components
   * SessionForm
 
 * /users/:userId
-  * ProfileComponent(login, logout, cart, search bar, order)
+  * ProfileComponent
 
 * /users/:userId/:cartId
   * UserCartShow
@@ -24,9 +24,6 @@ Frontend routes and components
 * /reviews/reviewId
   * ReviewShow
 
-* /products/new
-  * ProductForm
-
 * /products
   * ProductsIndex
 
@@ -39,15 +36,5 @@ Frontend routes and components
 * /products/:category 
   * ProductsByCategoryShow
 
-* /products/:category/:color (bonus)
-  * ProductsByCategoryByColorShow
 
-* /products/:supplierId
-  * ProductsBySupplier
-
-* /products/:supplierId/:category (bonus)
-  * ProductsBySupplierByCategory
-
-* /products/:supplierId/:category/:color (bonus)
-  * ProductsBySupplierByCategoryByColor
 
