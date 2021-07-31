@@ -5,11 +5,13 @@ Sample State
         users: {
             1: {
                 id: 1,
-                email: "sunny@gmail.com",
+                first name: sunny,
+                email: "sunny@gmail.com"
             }
-            1: {
-                id: 1,
-                email: "sunny@gmail.com",
+            3: {
+                id: 3,
+                first name: "furnitsy",
+                email: "furnitsy@gmail.com"
             }
         },
         products: {
