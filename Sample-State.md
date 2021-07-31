@@ -20,7 +20,7 @@ Sample State
                 stock: 4,
                 color: "blue",
                 price: 499.00,
-                supplierId: 3
+                category: couch
             },
               1: {
                 id: 2,
@@ -29,29 +29,23 @@ Sample State
                 stock: 4,
                 color: "yellow",
                 price: 499.00,
-                supplierId: 3
-            }
-        },
-        supplier: {
-            3: {
-                id: 3,
-                name: "Ashely furniture",
+                category: bench
             }
         },
         cart: {
-            1: {
-                id: 1,
+            3: {
+                id: 3,
                 userId: 1,
+            }
+        },
+        cart items: {
+            20: {
+                id: 20,
+                cartId: 3,
                 products: [1, 2]
             }
         },
-        order: {
-            10: {
-                id: 10,
-                userId: 1,
-                orderStatus: "order is being shipped"
-            }
-        },
+
         reviews: {
             1: {
                 id: 1,
