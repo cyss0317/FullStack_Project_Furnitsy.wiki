@@ -24,8 +24,6 @@
 | `price`       | float     | not null                  |
 
 
-* supplier_id reference to supplier, foreign key
-* index on supplier_id
 * index on name, color, price, stock
 
 
