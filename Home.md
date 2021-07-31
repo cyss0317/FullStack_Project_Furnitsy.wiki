@@ -1,8 +1,8 @@
-Welcome to the Sunny(Etsy) wiki!
+Welcome to the Furnitsy(Etsy) wiki!
 
-# Sunny Design Documents
+# Furnitsy Design Documents
 
-[Sunny Live](https://github.com/cyss0317/FullStack_Project_Sunny/wiki)
+[Furnitsy Live](https://github.com/cyss0317/FullStack_Project_Sunny/wiki)
 
 * [MVP List](https://github.com/cyss0317/FullStack_Project_Sunny/wiki/MVP-list)
 
