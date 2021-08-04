@@ -2,7 +2,7 @@ Welcome to the Furnitsy(Etsy) wiki!
 
 # Furnitsy Design Documents
 
-[Furnitsy Live](https://github.com/cyss0317/FullStack_Project_Sunny/wiki)
+[Furnitsy Live](https://furnitsy.herokuapp.com/#/)
 
 * [MVP List](https://github.com/cyss0317/FullStack_Project_Sunny/wiki/MVP-list)
 
