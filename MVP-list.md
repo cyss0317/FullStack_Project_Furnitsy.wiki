@@ -11,7 +11,7 @@ furnitures. User can search list of items by category, name, rating and etc...
 ### 2.Product listing( 3 day )
   * Products table
   * Create database for products
-
+  * Use AWS to store product's image files
 
 ### 3.Shopping cart ( 3 day)
   * Users can add item to cart/ remove item from cart
