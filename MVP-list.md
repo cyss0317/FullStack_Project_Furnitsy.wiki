@@ -3,11 +3,12 @@
  Sunny, a Etsy clone, is a website where users can sign in and out to purchase 
 furnitures. User can search list of items by category, name, rating and etc... 
 
-### 1.Account creation, login, user authentication ( 1 day )
+### 1.Account creation, login, user authentication ( 3 day )
   * Users can sign up, sign in, sign out
   * Users require to login to use some features(ex. buying, sign out)
 
-### 2.Add to cart ( 3 day)
+
+### 2.Shopping cart ( 3 day)
   * Users can add item to cart/ remove item from cart
   * Users can see the total amount
   * Discounted amount
