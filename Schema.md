@@ -19,7 +19,7 @@
 |---------------|-----------|---------------------------|
 | `id`          | integer   | not null, primary key     |
 | `name`        | string    | not null, indexed         |
-| `description` | string    | not null                  |
+| `description` | text      | not null                  |
 | `category`    | string    | not null, indexed         |
 | `measurement` | string    | not null                  |
 | `color`       | string    | not null, indexed         |
