@@ -1,6 +1,6 @@
 # MVP LIST
 
- Sunny, a Etsy clone, is a website where users can sign in and out to purchase 
+ Furnitsy, a Etsy clone, is a website where users can sign in and out to purchase 
 furnitures. User can search list of items by category, name, rating and etc... 
 
 ### 1.Account creation, login, user authentication ( 3 day )
